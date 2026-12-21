@@ -1,0 +1,26 @@
+{
+  "sourceId": "official.lanmountain.mygo",
+  "sourceName": "阑山桌面官方插件市场 (MyGo)",
+  "plugins": [
+    {
+      "id": "com.lanmountain.example.hello-js",
+      "packageFile": "market/packages/com.lanmountain.example.hello-js-1.0.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.example.hello-js-1.0.0.lmdpkg",
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/hello-js",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/README.md",
+      "tags": ["official", "example", "js", "focus", "counter"],
+      "releaseNotes": "官方 JS (goja) 沙盒示例插件：演示声明式 DSL、动作回传与持久化存储。",
+      "publishedAt": "2026-12-22T03:00:00Z"
+    },
+    {
+      "id": "com.lanmountain.example.pulse-wasm",
+      "packageFile": "market/packages/com.lanmountain.example.pulse-wasm-1.0.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.example.pulse-wasm-1.0.0.lmdpkg",
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/pulse-wasm",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/README.md",
+      "tags": ["official", "example", "wasm", "canvas", "waveform"],
+      "releaseNotes": "官方 Wasm (wazero) 沙盒示例插件：使用标准 Go //go:wasmexport 与 Canvas 2D 原语绘制脉冲波形。",
+      "publishedAt": "2026-12-22T03:00:00Z"
+    }
+  ]
+}

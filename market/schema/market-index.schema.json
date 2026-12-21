@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LanMountainDesktop MyGo Plugin Market Index",
+  "type": "object",
+  "required": ["schemaVersion", "sourceId", "sourceName", "generatedAt", "plugins"],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0.0" },
+    "sourceId": { "type": "string", "minLength": 1 },
+    "sourceName": { "type": "string", "minLength": 1 },
+    "generatedAt": { "type": "string", "minLength": 1 },
+    "plugins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "version",
+          "runtime",
+          "entry",
+          "downloadUrl",
+          "sha256",
+          "sizeBytes",
+          "widgets"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9._-]{1,64}$" },
+          "name": { "type": "string", "minLength": 1 },
+          "description": { "type": "string" },
+          "author": { "type": "string" },
+          "version": { "type": "string", "minLength": 1 },
+          "manifestVersion": { "type": "integer", "minimum": 1 },
+          "runtime": { "type": "string", "enum": ["js", "wasm"] },
+          "entry": { "type": "string", "minLength": 1 },
+          "permissions": { "type": "array", "items": { "type": "string" } },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "downloadUrl": { "type": "string", "pattern": "^https://" },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "sizeBytes": { "type": "integer", "minimum": 1 },
+          "repositoryUrl": { "type": "string" },
+          "readmeUrl": { "type": "string" },
+          "releaseNotes": { "type": "string" },
+          "publishedAt": { "type": "string" },
+          "widgets": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["id", "name"],
+              "properties": {
+                "id": { "type": "string", "minLength": 1 },
+                "name": { "type": "string", "minLength": 1 },
+                "category": { "type": "string" },
+                "summary": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

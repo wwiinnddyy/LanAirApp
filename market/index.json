@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceId": "official.lanmountain.mygo",
+  "sourceName": "阑山桌面官方插件市场 (MyGo)",
+  "generatedAt": "2026-12-21T19:03:21Z",
+  "plugins": [
+    {
+      "id": "com.lanmountain.example.hello-js",
+      "name": "专注计数器 (JS)",
+      "description": "基于 goja 沙盒的 JS 示例插件，演示 DSL 布局、动作回传与本地持久化存储",
+      "author": "阑山桌面",
+      "version": "1.0.0",
+      "manifestVersion": 1,
+      "runtime": "js",
+      "entry": "main.js",
+      "permissions": [
+        "storage"
+      ],
+      "tags": [
+        "official",
+        "example",
+        "js",
+        "focus",
+        "counter"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.example.hello-js-1.0.0.lmdpkg",
+      "sha256": "b98f0e2056c4b0ac6e7e07b31919f7d2d294087efe611d1309ff2bedf385d5a7",
+      "sizeBytes": 1699,
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/hello-js",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/README.md",
+      "releaseNotes": "官方 JS (goja) 沙盒示例插件：演示声明式 DSL、动作回传与持久化存储。",
+      "publishedAt": "2026-12-22T03:00:00Z",
+      "widgets": [
+        {
+          "id": "focus_counter",
+          "name": "专注计数",
+          "category": "tools",
+          "summary": "记录每日专注次数，支持自定义目标与主题色"
+        }
+      ]
+    },
+    {
+      "id": "com.lanmountain.example.pulse-wasm",
+      "name": "声波脉冲 (Wasm)",
+      "description": "基于 wazero 沙盒的高性能 Wasm 示例插件，使用 Canvas 2D 原语绘制实时脉冲条",
+      "author": "阑山桌面",
+      "version": "1.0.0",
+      "manifestVersion": 1,
+      "runtime": "wasm",
+      "entry": "widget.wasm",
+      "permissions": [
+        "storage"
+      ],
+      "tags": [
+        "official",
+        "example",
+        "wasm",
+        "canvas",
+        "waveform"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.example.pulse-wasm-1.0.0.lmdpkg",
+      "sha256": "0de40f81ab0001a382ccc20c507a509363fa77d75837afad8f7b469bdb2f90ad",
+      "sizeBytes": 1255979,
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/pulse-wasm",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/README.md",
+      "releaseNotes": "官方 Wasm (wazero) 沙盒示例插件：使用标准 Go //go:wasmexport 与 Canvas 2D 原语绘制脉冲波形。",
+      "publishedAt": "2026-12-22T03:00:00Z",
+      "widgets": [
+        {
+          "id": "pulse_meter",
+          "name": "声波脉冲",
+          "category": "tools",
+          "summary": "使用 Wasm 高速计算并输出 GPU 2D 矢量柱状波形"
+        }
+      ]
+    }
+  ]
+}
