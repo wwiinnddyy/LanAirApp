@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "sourceId": "official.lanmountain.mygo",
   "sourceName": "阑山桌面官方插件市场 (MyGo)",
-  "generatedAt": "2026-12-21T19:03:21Z",
+  "generatedAt": "2026-12-21T19:05:11Z",
   "plugins": [
     {
       "id": "com.lanmountain.example.hello-js",
