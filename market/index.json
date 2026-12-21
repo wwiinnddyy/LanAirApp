@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "sourceId": "official.lanmountain.mygo",
   "sourceName": "阑山桌面官方插件市场 (MyGo)",
-  "generatedAt": "2026-12-21T19:05:11Z",
+  "generatedAt": "2026-12-21T20:25:02Z",
   "plugins": [
     {
       "id": "com.lanmountain.example.hello-js",
@@ -71,6 +71,54 @@
           "name": "声波脉冲",
           "category": "tools",
           "summary": "使用 Wasm 高速计算并输出 GPU 2D 矢量柱状波形"
+        }
+      ]
+    },
+    {
+      "id": "com.lanmountain.schedule",
+      "name": "阑山计划",
+      "description": "移植自旧版 LanMountainDesktop.SchedulePlugin 的轻量日程轻应用，提供下一件事、今日时间线与今日作战板三个联动组件，基于 goja 沙盒本地持久化。",
+      "author": "阑山桌面",
+      "version": "1.0.0",
+      "manifestVersion": 1,
+      "runtime": "js",
+      "entry": "main.js",
+      "permissions": [
+        "storage"
+      ],
+      "tags": [
+        "official",
+        "schedule",
+        "todo",
+        "timeline",
+        "js",
+        "canvas"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.schedule-1.0.0.lmdpkg",
+      "sha256": "097748657511e0f07fddcca36d5dbaa86e1e9b9bf81aa11d6ee948e2b51d16b2",
+      "sizeBytes": 7308,
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/schedule",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/schedule/README.md",
+      "releaseNotes": "首个由旧版 C# 插件移植的正式 JS (goja) 插件：包含下一件事（2×2）、今日时间线（4×2 Canvas 2D）与今日作战板（4×4 可勾选清单），三组件共享本地持久化存储。",
+      "publishedAt": "2026-12-22T04:25:00Z",
+      "widgets": [
+        {
+          "id": "next_plan",
+          "name": "下一件事",
+          "category": "tools",
+          "summary": "聚焦当下或即将开始的日程，支持实时进度与一键完成/跳过"
+        },
+        {
+          "id": "today_timeline",
+          "name": "今日时间线",
+          "category": "tools",
+          "summary": "用 GPU Canvas 2D 绘制全天日程轴与当前时间指针"
+        },
+        {
+          "id": "today_board",
+          "name": "今日作战板",
+          "category": "tools",
+          "summary": "可交互的今日任务清单，勾选完成状态自动同步到所有计划组件"
         }
       ]
     }
