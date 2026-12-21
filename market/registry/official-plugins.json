@@ -24,13 +24,13 @@
     },
     {
       "id": "com.lanmountain.schedule",
-      "packageFile": "market/packages/com.lanmountain.schedule-1.0.0.lmdpkg",
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.schedule-1.0.0.lmdpkg",
+      "packageFile": "market/packages/com.lanmountain.schedule-1.1.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.schedule-1.1.0.lmdpkg",
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/schedule",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/schedule/README.md",
-      "tags": ["official", "schedule", "todo", "timeline", "js", "canvas"],
-      "releaseNotes": "首个由旧版 C# 插件移植的正式 JS (goja) 插件：包含下一件事（2×2）、今日时间线（4×2 Canvas 2D）与今日作战板（4×4 可勾选清单），三组件共享本地持久化存储。",
-      "publishedAt": "2026-12-22T04:25:00Z"
+      "tags": ["official", "schedule", "todo", "timeline", "js", "canvas", "window"],
+      "releaseNotes": "v1.1.0：支持点击「+ 新建」打开插件自定义独立「新建日程」窗口（含标题/时间输入、类型与优先级选择），保存后实时同步三个桌面组件。",
+      "publishedAt": "2026-12-22T04:33:00Z"
     }
   ]
 }

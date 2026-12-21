@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "sourceId": "official.lanmountain.mygo",
   "sourceName": "阑山桌面官方插件市场 (MyGo)",
-  "generatedAt": "2026-12-21T20:25:38Z",
+  "generatedAt": "2026-12-21T20:33:43Z",
   "plugins": [
     {
       "id": "com.lanmountain.example.hello-js",
@@ -77,9 +77,9 @@
     {
       "id": "com.lanmountain.schedule",
       "name": "阑山计划",
-      "description": "移植自旧版 LanMountainDesktop.SchedulePlugin 的轻量日程轻应用，提供下一件事、今日时间线与今日作战板三个联动组件，基于 goja 沙盒本地持久化。",
+      "description": "移植自旧版 LanMountainDesktop.SchedulePlugin 的轻量日程轻应用，提供下一件事、今日时间线、今日作战板三个联动组件，并支持插件自定义独立「新建日程」窗口。",
       "author": "阑山桌面",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "manifestVersion": 1,
       "runtime": "js",
       "entry": "main.js",
@@ -92,15 +92,16 @@
         "todo",
         "timeline",
         "js",
-        "canvas"
+        "canvas",
+        "window"
       ],
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.schedule-1.0.0.lmdpkg",
-      "sha256": "097748657511e0f07fddcca36d5dbaa86e1e9b9bf81aa11d6ee948e2b51d16b2",
-      "sizeBytes": 7308,
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.schedule-1.1.0.lmdpkg",
+      "sha256": "6c84fdc6d3e302b56229c2dbcac0bb7a23b90508d6e6b123740fffe4d339a9fe",
+      "sizeBytes": 8447,
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/schedule",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/schedule/README.md",
-      "releaseNotes": "首个由旧版 C# 插件移植的正式 JS (goja) 插件：包含下一件事（2×2）、今日时间线（4×2 Canvas 2D）与今日作战板（4×4 可勾选清单），三组件共享本地持久化存储。",
-      "publishedAt": "2026-12-22T04:25:00Z",
+      "releaseNotes": "v1.1.0：支持点击「+ 新建」打开插件自定义独立「新建日程」窗口（含标题/时间输入、类型与优先级选择），保存后实时同步三个桌面组件。",
+      "publishedAt": "2026-12-22T04:33:00Z",
       "widgets": [
         {
           "id": "next_plan",
