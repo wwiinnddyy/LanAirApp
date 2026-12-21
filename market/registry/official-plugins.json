@@ -29,8 +29,38 @@
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/schedule",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/schedule/README.md",
       "tags": ["official", "schedule", "todo", "timeline", "js", "canvas", "window"],
-      "releaseNotes": "v1.1.0：支持点击「+ 新建」打开插件自定义独立「新建日程」窗口（含标题/时间输入、类型与优先级选择），保存后实时同步三个桌面组件。",
-      "publishedAt": "2026-12-22T04:33:00Z"
+      "releaseNotes": "轻量日程管理插件：包含下一件事（2×2）、今日时间线（4×2 Canvas 2D）、今日作战板（4×4 可勾选清单）及独立「新建日程」窗口。",
+      "publishedAt": "2026-12-22T04:36:00Z"
+    },
+    {
+      "id": "com.lanmountain.hot",
+      "packageFile": "market/packages/com.lanmountain.hot-1.0.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.hot-1.0.0.lmdpkg",
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/hot",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/hot/README.md",
+      "tags": ["official", "news", "hotlist", "zhihu", "js", "window"],
+      "releaseNotes": "实时查看知乎热门话题榜单，支持本地缓存、一键刷新与独立详情阅读窗口。",
+      "publishedAt": "2026-12-22T04:36:00Z"
+    },
+    {
+      "id": "com.lanmountain.word",
+      "packageFile": "market/packages/com.lanmountain.word-1.0.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.word-1.0.0.lmdpkg",
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/word",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/word/README.md",
+      "tags": ["official", "dictionary", "english", "vocabulary", "js", "window"],
+      "releaseNotes": "每日英文词汇卡片与在线查词工具，支持独立查词窗口、历史记录缓存与双组件联动。",
+      "publishedAt": "2026-12-22T04:36:00Z"
+    },
+    {
+      "id": "com.lanmountain.aod",
+      "packageFile": "market/packages/com.lanmountain.aod-1.0.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.aod-1.0.0.lmdpkg",
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/aod",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/aod/README.md",
+      "tags": ["official", "clock", "ambient", "focus", "js", "window"],
+      "releaseNotes": "极简风格大字时钟与今日进度卡片，可一键打开独立大屏时钟窗口并自定义座右铭。",
+      "publishedAt": "2026-12-22T04:36:00Z"
     }
   ]
 }

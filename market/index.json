@@ -2,8 +2,41 @@
   "schemaVersion": "1.0.0",
   "sourceId": "official.lanmountain.mygo",
   "sourceName": "阑山桌面官方插件市场 (MyGo)",
-  "generatedAt": "2026-12-21T20:34:23Z",
+  "generatedAt": "2026-12-21T20:37:09Z",
   "plugins": [
+    {
+      "id": "com.lanmountain.aod",
+      "name": "极简息屏",
+      "description": "极简风格大字时钟与今日进度卡片，可一键打开独立大屏时钟窗口并自定义座右铭。",
+      "author": "阑山桌面",
+      "version": "1.0.0",
+      "manifestVersion": 1,
+      "runtime": "js",
+      "entry": "main.js",
+      "tags": [
+        "official",
+        "clock",
+        "ambient",
+        "focus",
+        "js",
+        "window"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.aod-1.0.0.lmdpkg",
+      "sha256": "097ff68622a0fd5b9428f75a596db14a2bb19ac80383b47c4b91f113735848a6",
+      "sizeBytes": 2665,
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/aod",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/aod/README.md",
+      "releaseNotes": "极简风格大字时钟与今日进度卡片，可一键打开独立大屏时钟窗口并自定义座右铭。",
+      "publishedAt": "2026-12-22T04:36:00Z",
+      "widgets": [
+        {
+          "id": "ambient_clock",
+          "name": "极简时刻",
+          "category": "clocks",
+          "summary": "大字时间、今日时间进度条与自定义座右铭，支持打开独立大屏窗口"
+        }
+      ]
+    },
     {
       "id": "com.lanmountain.example.hello-js",
       "name": "专注计数器 (JS)",
@@ -75,9 +108,42 @@
       ]
     },
     {
+      "id": "com.lanmountain.hot",
+      "name": "知乎热榜",
+      "description": "实时查看知乎热门话题榜单，支持本地缓存、一键刷新与独立详情阅读窗口。",
+      "author": "阑山桌面",
+      "version": "1.0.0",
+      "manifestVersion": 1,
+      "runtime": "js",
+      "entry": "main.js",
+      "tags": [
+        "official",
+        "news",
+        "hotlist",
+        "zhihu",
+        "js",
+        "window"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.hot-1.0.0.lmdpkg",
+      "sha256": "2f2129872d2805eb6d285a17cf64be714168171e5a9c36c55cd7be606b620c9d",
+      "sizeBytes": 3836,
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/hot",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/hot/README.md",
+      "releaseNotes": "实时查看知乎热门话题榜单，支持本地缓存、一键刷新与独立详情阅读窗口。",
+      "publishedAt": "2026-12-22T04:36:00Z",
+      "widgets": [
+        {
+          "id": "zhihu_hot",
+          "name": "知乎热榜",
+          "category": "info",
+          "summary": "展示当前热榜前排话题与热度，点击条目可打开详情并跳转浏览器"
+        }
+      ]
+    },
+    {
       "id": "com.lanmountain.schedule",
       "name": "阑山计划",
-      "description": "移植自旧版 LanMountainDesktop.SchedulePlugin 的轻量日程轻应用，提供下一件事、今日时间线、今日作战板三个联动组件，并支持插件自定义独立「新建日程」窗口。",
+      "description": "轻量日程管理应用，提供下一件事、今日时间线与今日作战板三个联动组件，支持独立「新建日程」窗口与本地持久化。",
       "author": "阑山桌面",
       "version": "1.1.0",
       "manifestVersion": 1,
@@ -96,12 +162,12 @@
         "window"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.schedule-1.1.0.lmdpkg",
-      "sha256": "6c84fdc6d3e302b56229c2dbcac0bb7a23b90508d6e6b123740fffe4d339a9fe",
-      "sizeBytes": 8447,
+      "sha256": "47cc8a9ab97a49c011c78e6c2c5a0c4edc25ad4668f7eff96b08f8cccb3424eb",
+      "sizeBytes": 8379,
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/schedule",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/schedule/README.md",
-      "releaseNotes": "v1.1.0：支持点击「+ 新建」打开插件自定义独立「新建日程」窗口（含标题/时间输入、类型与优先级选择），保存后实时同步三个桌面组件。",
-      "publishedAt": "2026-12-22T04:33:00Z",
+      "releaseNotes": "轻量日程管理插件：包含下一件事（2×2）、今日时间线（4×2 Canvas 2D）、今日作战板（4×4 可勾选清单）及独立「新建日程」窗口。",
+      "publishedAt": "2026-12-22T04:36:00Z",
       "widgets": [
         {
           "id": "next_plan",
@@ -120,6 +186,45 @@
           "name": "今日作战板",
           "category": "tools",
           "summary": "可交互的今日任务清单，勾选完成状态自动同步到所有计划组件"
+        }
+      ]
+    },
+    {
+      "id": "com.lanmountain.word",
+      "name": "每日词典",
+      "description": "每日英文词汇卡片与在线查词工具，支持独立查词窗口、历史记录缓存与双组件联动。",
+      "author": "阑山桌面",
+      "version": "1.0.0",
+      "manifestVersion": 1,
+      "runtime": "js",
+      "entry": "main.js",
+      "tags": [
+        "official",
+        "dictionary",
+        "english",
+        "vocabulary",
+        "js",
+        "window"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.word-1.0.0.lmdpkg",
+      "sha256": "be20f11c490421fe4248535bab1cc58d4d0e2547769ede33214b06bef2893731",
+      "sizeBytes": 4344,
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/word",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/word/README.md",
+      "releaseNotes": "每日英文词汇卡片与在线查词工具，支持独立查词窗口、历史记录缓存与双组件联动。",
+      "publishedAt": "2026-12-22T04:36:00Z",
+      "widgets": [
+        {
+          "id": "daily_word",
+          "name": "每日一词",
+          "category": "tools",
+          "summary": "展示每日精选单词、音标与释义，点击可切换或打开查词窗口"
+        },
+        {
+          "id": "word_lookup",
+          "name": "单词速查",
+          "category": "tools",
+          "summary": "展示最近查询的词条与完整释义，一键打开独立查词窗口"
         }
       ]
     }
