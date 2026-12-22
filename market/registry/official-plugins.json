@@ -74,13 +74,13 @@
     },
     {
       "id": "com.lanmountain.classworks",
-      "packageFile": "market/packages/com.lanmountain.classworks-1.0.0.lmdpkg",
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.classworks-1.0.0.lmdpkg",
+      "packageFile": "market/packages/com.lanmountain.classworks-1.1.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.classworks-1.1.0.lmdpkg",
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/classworks",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/classworks/README.md",
-      "tags": ["official", "education", "homework", "sync", "js", "window"],
-      "releaseNotes": "同步并展示班级每日作业板，支持独立账号登录窗口、离线缓存、作业详情与云端编辑回写（仅保存 Token）。",
-      "publishedAt": "2026-12-22T08:55:00Z"
+      "tags": ["official", "education", "homework", "sync", "webview", "js", "window"],
+      "releaseNotes": "v1.1.0：一站式升级，新增内置 WebView 一键登录（zerocat.dev/oauth）、直接粘贴 Token、本地勾选完成、新增/编辑/删除作业及云端双向同步（保留 attendance 字段）。",
+      "publishedAt": "2026-12-22T12:50:00Z"
     },
     {
       "id": "com.lanmountain.filehelper",

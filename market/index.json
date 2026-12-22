@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "sourceId": "official.lanmountain.mygo",
   "sourceName": "阑山桌面官方插件市场 (MyGo)",
-  "generatedAt": "2026-12-22T01:27:10Z",
+  "generatedAt": "2026-12-22T04:50:58Z",
   "plugins": [
     {
       "id": "com.lanmountain.aod",
@@ -40,9 +40,9 @@
     {
       "id": "com.lanmountain.classworks",
       "name": "Classworks 作业",
-      "description": "同步并展示班级每日作业板，支持独立账号登录窗口、离线缓存、作业详情与云端编辑回写。",
+      "description": "一站式班级作业板：内置 WebView 登录与 Token 配置、本地勾选完成、新增/编辑/删除作业及云端双向同步。",
       "author": "Classworks4LanDesktop",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "manifestVersion": 1,
       "runtime": "js",
       "entry": "main.js",
@@ -51,22 +51,23 @@
         "education",
         "homework",
         "sync",
+        "webview",
         "js",
         "window"
       ],
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.classworks-1.0.0.lmdpkg",
-      "sha256": "6bd2a7224fea5cc410b91324110a894450e5b1d10545f9dc43d981b46c0d14e9",
-      "sizeBytes": 5397,
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.classworks-1.1.0.lmdpkg",
+      "sha256": "342646e5aa2425e8847870587d0ed7d528e880b19c1e9bad6b5eb1bac5f8723e",
+      "sizeBytes": 6621,
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/classworks",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/classworks/README.md",
-      "releaseNotes": "同步并展示班级每日作业板，支持独立账号登录窗口、离线缓存、作业详情与云端编辑回写（仅保存 Token）。",
-      "publishedAt": "2026-12-22T08:55:00Z",
+      "releaseNotes": "v1.1.0：一站式升级，新增内置 WebView 一键登录（zerocat.dev/oauth）、直接粘贴 Token、本地勾选完成、新增/编辑/删除作业及云端双向同步（保留 attendance 字段）。",
+      "publishedAt": "2026-12-22T12:50:00Z",
       "widgets": [
         {
           "id": "homework_board",
           "name": "班级作业",
           "category": "info",
-          "summary": "同步每日科目作业清单，点击「登录」配置班级同步，支持查看与新增作业"
+          "summary": "同步每日科目作业，支持应用内 WebView 登录、勾选完成与新建/编辑作业回写"
         }
       ]
     },
