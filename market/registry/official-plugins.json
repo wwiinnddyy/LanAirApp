@@ -81,6 +81,16 @@
       "tags": ["official", "education", "homework", "sync", "js", "window"],
       "releaseNotes": "同步并展示班级每日作业板，支持独立账号登录窗口、离线缓存、作业详情与云端编辑回写（仅保存 Token）。",
       "publishedAt": "2026-12-22T08:55:00Z"
+    },
+    {
+      "id": "com.lanmountain.filehelper",
+      "packageFile": "market/packages/com.lanmountain.filehelper-1.0.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.filehelper-1.0.0.lmdpkg",
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/filehelper",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/filehelper/README.md",
+      "tags": ["official", "wechat", "filehelper", "webview", "js", "window"],
+      "releaseNotes": "原样内嵌微信网页版文件传输助手（WebView2 / WKWebView / WebKitGTK），支持扫码登录、持久会话、真实文件下载与一键放大窗口。",
+      "publishedAt": "2026-12-22T09:26:00Z"
     }
   ]
 }

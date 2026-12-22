@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "sourceId": "official.lanmountain.mygo",
   "sourceName": "阑山桌面官方插件市场 (MyGo)",
-  "generatedAt": "2026-12-22T00:56:31Z",
+  "generatedAt": "2026-12-22T01:26:38Z",
   "plugins": [
     {
       "id": "com.lanmountain.aod",
@@ -137,6 +137,39 @@
           "name": "声波脉冲",
           "category": "tools",
           "summary": "使用 Wasm 高速计算并输出 GPU 2D 矢量柱状波形"
+        }
+      ]
+    },
+    {
+      "id": "com.lanmountain.filehelper",
+      "name": "微信文件传输助手",
+      "description": "在桌面组件与独立窗口中原样内嵌微信网页版文件传输助手，支持扫码登录、持久会话与真实文件下载。",
+      "author": "阑山桌面",
+      "version": "1.0.0",
+      "manifestVersion": 1,
+      "runtime": "js",
+      "entry": "main.js",
+      "tags": [
+        "official",
+        "wechat",
+        "filehelper",
+        "webview",
+        "js",
+        "window"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.filehelper-1.0.0.lmdpkg",
+      "sha256": "bb0ce75425eb6ee2f5ca120f59fb08e953a1639bdec55503621f7a0df01cbac7",
+      "sizeBytes": 2404,
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/filehelper",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/filehelper/README.md",
+      "releaseNotes": "原样内嵌微信网页版文件传输助手（WebView2 / WKWebView / WebKitGTK），支持扫码登录、持久会话、真实文件下载与一键放大窗口。",
+      "publishedAt": "2026-12-22T09:26:00Z",
+      "widgets": [
+        {
+          "id": "filehelper_web",
+          "name": "文件传输助手",
+          "category": "tools",
+          "summary": "内嵌原版微信文件传输助手网页，扫码即用，支持真实文件下载与独立大窗口"
         }
       ]
     },
