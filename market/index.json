@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "sourceId": "official.lanmountain.mygo",
   "sourceName": "阑山桌面官方插件市场 (MyGo)",
-  "generatedAt": "2026-12-22T04:51:27Z",
+  "generatedAt": "2026-12-22T06:29:55Z",
   "plugins": [
     {
       "id": "com.lanmountain.aod",
@@ -22,8 +22,8 @@
         "window"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.aod-1.0.0.lmdpkg",
-      "sha256": "097ff68622a0fd5b9428f75a596db14a2bb19ac80383b47c4b91f113735848a6",
-      "sizeBytes": 2665,
+      "sha256": "65cb180daf58658bf197368e09e32ede5626c7632c194def8f91c51f21c20f2f",
+      "sizeBytes": 2671,
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/aod",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/aod/README.md",
       "releaseNotes": "极简风格大字时钟与今日进度卡片，可一键打开独立大屏时钟窗口并自定义座右铭。",
@@ -32,7 +32,7 @@
         {
           "id": "ambient_clock",
           "name": "极简时刻",
-          "category": "clocks",
+          "category": "time",
           "summary": "大字时间、今日时间进度条与自定义座右铭，支持打开独立大屏窗口"
         }
       ]
@@ -56,8 +56,8 @@
         "window"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.classworks-1.1.0.lmdpkg",
-      "sha256": "342646e5aa2425e8847870587d0ed7d528e880b19c1e9bad6b5eb1bac5f8723e",
-      "sizeBytes": 6621,
+      "sha256": "c13de36483d85d86eff7ac865adeae1569382c5151afb696ffe6000f41e403b1",
+      "sizeBytes": 6626,
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/classworks",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/classworks/README.md",
       "releaseNotes": "v1.1.0：一站式升级，新增内置 WebView 一键登录（zerocat.dev/oauth）、直接粘贴 Token、本地勾选完成、新增/编辑/删除作业及云端双向同步（保留 attendance 字段）。",
@@ -66,7 +66,7 @@
         {
           "id": "homework_board",
           "name": "班级作业",
-          "category": "info",
+          "category": "study",
           "summary": "同步每日科目作业，支持应用内 WebView 登录、勾选完成与新建/编辑作业回写"
         }
       ]
@@ -91,8 +91,8 @@
         "counter"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.example.hello-js-1.0.0.lmdpkg",
-      "sha256": "b98f0e2056c4b0ac6e7e07b31919f7d2d294087efe611d1309ff2bedf385d5a7",
-      "sizeBytes": 1699,
+      "sha256": "8e64b4ab59f08e0fb7c954d036493f8ac1acb9a6e48afaa505134a2cf49d6418",
+      "sizeBytes": 1706,
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/hello-js",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/README.md",
       "releaseNotes": "官方 JS (goja) 沙盒示例插件：演示声明式 DSL、动作回传与持久化存储。",
@@ -101,7 +101,7 @@
         {
           "id": "focus_counter",
           "name": "专注计数",
-          "category": "tools",
+          "category": "productivity",
           "summary": "记录每日专注次数，支持自定义目标与主题色"
         }
       ]
@@ -126,8 +126,8 @@
         "waveform"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.example.pulse-wasm-1.0.0.lmdpkg",
-      "sha256": "0de40f81ab0001a382ccc20c507a509363fa77d75837afad8f7b469bdb2f90ad",
-      "sizeBytes": 1255979,
+      "sha256": "52b9f2f83760d2437a0bc86a45fc90721c427b63f2ea8c2d786c169f59bc7f90",
+      "sizeBytes": 1255980,
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/pulse-wasm",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/README.md",
       "releaseNotes": "官方 Wasm (wazero) 沙盒示例插件：使用标准 Go //go:wasmexport 与 Canvas 2D 原语绘制脉冲波形。",
@@ -136,7 +136,7 @@
         {
           "id": "pulse_meter",
           "name": "声波脉冲",
-          "category": "tools",
+          "category": "media",
           "summary": "使用 Wasm 高速计算并输出 GPU 2D 矢量柱状波形"
         }
       ]
@@ -229,8 +229,8 @@
         "window"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.schedule-1.1.0.lmdpkg",
-      "sha256": "47cc8a9ab97a49c011c78e6c2c5a0c4edc25ad4668f7eff96b08f8cccb3424eb",
-      "sizeBytes": 8379,
+      "sha256": "94055860dfadd6b1d0f935230f1902fac8606830e2f9586fc2f4f3b83512c230",
+      "sizeBytes": 8396,
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/schedule",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/schedule/README.md",
       "releaseNotes": "轻量日程管理插件：包含下一件事（2×2）、今日时间线（4×2 Canvas 2D）、今日作战板（4×4 可勾选清单）及独立「新建日程」窗口。",
@@ -239,19 +239,19 @@
         {
           "id": "next_plan",
           "name": "下一件事",
-          "category": "tools",
+          "category": "productivity",
           "summary": "聚焦当下或即将开始的日程，支持实时进度与一键完成/跳过"
         },
         {
           "id": "today_timeline",
           "name": "今日时间线",
-          "category": "tools",
+          "category": "productivity",
           "summary": "用 GPU Canvas 2D 绘制全天日程轴与当前时间指针"
         },
         {
           "id": "today_board",
           "name": "今日作战板",
-          "category": "tools",
+          "category": "productivity",
           "summary": "可交互的今日任务清单，勾选完成状态自动同步到所有计划组件"
         }
       ]
@@ -274,8 +274,8 @@
         "window"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.word-1.0.0.lmdpkg",
-      "sha256": "be20f11c490421fe4248535bab1cc58d4d0e2547769ede33214b06bef2893731",
-      "sizeBytes": 4344,
+      "sha256": "7cce08683260d5eeac3487a94f36f865302fea25869856265762257dbd9a7ac0",
+      "sizeBytes": 4351,
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/word",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/word/README.md",
       "releaseNotes": "每日英文词汇卡片与在线查词工具，支持独立查词窗口、历史记录缓存与双组件联动。",
@@ -284,13 +284,13 @@
         {
           "id": "daily_word",
           "name": "每日一词",
-          "category": "tools",
+          "category": "study",
           "summary": "展示每日精选单词、音标与释义，点击可切换或打开查词窗口"
         },
         {
           "id": "word_lookup",
           "name": "单词速查",
-          "category": "tools",
+          "category": "study",
           "summary": "展示最近查询的词条与完整释义，一键打开独立查词窗口"
         }
       ]
@@ -313,8 +313,8 @@
         "window"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.voicehub.landesktop-1.0.0.lmdpkg",
-      "sha256": "d7f042f54909aae413e0d2855166cee40fa2a77804b6522e8532630868e31e2b",
-      "sizeBytes": 3994,
+      "sha256": "2fd1209cbeac0b365dd63c72b5d379b498a0741d6f72a50ed8242b80cc3f0f73",
+      "sizeBytes": 4008,
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/voicehub",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/voicehub/README.md",
       "releaseNotes": "展示声动校园广播电台公开排期歌单，支持播放顺序展示、本地离线缓存、自定义 API 与详情窗口。",
@@ -323,7 +323,7 @@
         {
           "id": "voicehub_playlist",
           "name": "声动校园歌单",
-          "category": "info",
+          "category": "media",
           "summary": "显示校园广播公开歌单、歌手与点歌人，点击可查看歌曲详情"
         }
       ]
