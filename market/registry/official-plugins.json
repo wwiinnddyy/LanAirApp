@@ -61,6 +61,26 @@
       "tags": ["official", "clock", "ambient", "focus", "js", "window"],
       "releaseNotes": "极简风格大字时钟与今日进度卡片，可一键打开独立大屏时钟窗口并自定义座右铭。",
       "publishedAt": "2026-12-22T04:36:00Z"
+    },
+    {
+      "id": "com.voicehub.landesktop",
+      "packageFile": "market/packages/com.voicehub.landesktop-1.0.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.voicehub.landesktop-1.0.0.lmdpkg",
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/voicehub",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/voicehub/README.md",
+      "tags": ["official", "music", "radio", "campus", "js", "window"],
+      "releaseNotes": "展示声动校园广播电台公开排期歌单，支持播放顺序展示、本地离线缓存、自定义 API 与详情窗口。",
+      "publishedAt": "2026-12-22T08:55:00Z"
+    },
+    {
+      "id": "com.lanmountain.classworks",
+      "packageFile": "market/packages/com.lanmountain.classworks-1.0.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.classworks-1.0.0.lmdpkg",
+      "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/classworks",
+      "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/classworks/README.md",
+      "tags": ["official", "education", "homework", "sync", "js", "window"],
+      "releaseNotes": "同步并展示班级每日作业板，支持独立账号登录窗口、离线缓存、作业详情与云端编辑回写（仅保存 Token）。",
+      "publishedAt": "2026-12-22T08:55:00Z"
     }
   ]
 }
