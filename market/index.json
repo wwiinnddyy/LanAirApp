@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "sourceId": "official.lanmountain.mygo",
   "sourceName": "阑山桌面官方插件市场 (MyGo)",
-  "generatedAt": "2026-12-22T06:31:31Z",
+  "generatedAt": "2026-12-23T04:41:59Z",
   "plugins": [
     {
       "id": "com.lanmountain.aod",
@@ -176,10 +176,10 @@
     },
     {
       "id": "com.lanmountain.hot",
-      "name": "知乎热榜",
-      "description": "实时查看知乎热门话题榜单，支持本地缓存、一键刷新与独立详情阅读窗口。",
+      "name": "全网热榜",
+      "description": "聚合知乎、微博、B站、抖音、百度、头条、贴吧、澎湃、腾讯、掘金、少数派、V2EX 等 13 大主流热榜，支持一键切换榜单、独立聚合阅读中心、离线缓存与详情跳转。",
       "author": "阑山桌面",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "manifestVersion": 1,
       "runtime": "js",
       "entry": "main.js",
@@ -188,22 +188,38 @@
         "news",
         "hotlist",
         "zhihu",
+        "weibo",
+        "bilibili",
+        "douyin",
+        "baidu",
         "js",
         "window"
       ],
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.hot-1.0.0.lmdpkg",
-      "sha256": "2f2129872d2805eb6d285a17cf64be714168171e5a9c36c55cd7be606b620c9d",
-      "sizeBytes": 3836,
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.hot-2.0.0.lmdpkg",
+      "sha256": "892f194e8c34c963fac453fda69efa5de42135e1dff5250f290abdbd722ac421",
+      "sizeBytes": 10280,
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/hot",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/hot/README.md",
-      "releaseNotes": "实时查看知乎热门话题榜单，支持本地缓存、一键刷新与独立详情阅读窗口。",
-      "publishedAt": "2026-12-22T04:36:00Z",
+      "releaseNotes": "v2.0.0：升级为「全网热榜」聚合插件，修复知乎热榜接口解析，新增微博/B站/抖音/百度/头条/贴吧/澎湃/腾讯/掘金/少数派/V2EX 共 13 大实时榜单、全网热榜中心窗口、热点速览组件与分源离线缓存。",
+      "publishedAt": "2026-12-23T04:40:00Z",
       "widgets": [
+        {
+          "id": "hot_board",
+          "name": "全网热榜",
+          "category": "info",
+          "summary": "多平台热榜聚合卡片，支持快速切换榜单、一键刷新与打开完整热榜中心"
+        },
+        {
+          "id": "hot_ticker",
+          "name": "热点速览",
+          "category": "info",
+          "summary": "紧凑横版热点卡，展示所选榜单前几条焦点话题与热度"
+        },
         {
           "id": "zhihu_hot",
           "name": "知乎热榜",
           "category": "info",
-          "summary": "展示当前热榜前排话题与热度，点击条目可打开详情并跳转浏览器"
+          "summary": "专注展示知乎热门话题榜单与热度，兼容原有布局"
         }
       ]
     },

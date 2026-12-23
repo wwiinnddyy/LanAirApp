@@ -34,13 +34,13 @@
     },
     {
       "id": "com.lanmountain.hot",
-      "packageFile": "market/packages/com.lanmountain.hot-1.0.0.lmdpkg",
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.hot-1.0.0.lmdpkg",
+      "packageFile": "market/packages/com.lanmountain.hot-2.0.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.hot-2.0.0.lmdpkg",
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/hot",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/hot/README.md",
-      "tags": ["official", "news", "hotlist", "zhihu", "js", "window"],
-      "releaseNotes": "实时查看知乎热门话题榜单，支持本地缓存、一键刷新与独立详情阅读窗口。",
-      "publishedAt": "2026-12-22T04:36:00Z"
+      "tags": ["official", "news", "hotlist", "zhihu", "weibo", "bilibili", "douyin", "baidu", "js", "window"],
+      "releaseNotes": "v2.0.0：升级为「全网热榜」聚合插件，修复知乎热榜接口解析，新增微博/B站/抖音/百度/头条/贴吧/澎湃/腾讯/掘金/少数派/V2EX 共 13 大实时榜单、全网热榜中心窗口、热点速览组件与分源离线缓存。",
+      "publishedAt": "2026-12-23T04:40:00Z"
     },
     {
       "id": "com.lanmountain.word",
