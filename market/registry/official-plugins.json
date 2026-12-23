@@ -4,13 +4,13 @@
   "plugins": [
     {
       "id": "com.lanmountain.example.hello-js",
-      "packageFile": "market/packages/com.lanmountain.example.hello-js-1.0.0.lmdpkg",
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.example.hello-js-1.0.0.lmdpkg",
+      "packageFile": "market/packages/com.lanmountain.example.hello-js-1.1.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.example.hello-js-1.1.0.lmdpkg",
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/hello-js",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/README.md",
       "tags": ["official", "example", "js", "focus", "counter"],
-      "releaseNotes": "官方 JS (goja) 沙盒示例插件：演示声明式 DSL、动作回传与持久化存储。",
-      "publishedAt": "2026-12-22T03:00:00Z"
+      "releaseNotes": "v1.1.0：为专注图标与操作按钮补齐语义图标。",
+      "publishedAt": "2026-12-23T06:20:00Z"
     },
     {
       "id": "com.lanmountain.example.pulse-wasm",
@@ -24,73 +24,73 @@
     },
     {
       "id": "com.lanmountain.schedule",
-      "packageFile": "market/packages/com.lanmountain.schedule-1.1.0.lmdpkg",
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.schedule-1.1.0.lmdpkg",
+      "packageFile": "market/packages/com.lanmountain.schedule-1.2.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.schedule-1.2.0.lmdpkg",
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/schedule",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/schedule/README.md",
       "tags": ["official", "schedule", "todo", "timeline", "js", "canvas", "window"],
-      "releaseNotes": "轻量日程管理插件：包含下一件事（2×2）、今日时间线（4×2 Canvas 2D）、今日作战板（4×4 可勾选清单）及独立「新建日程」窗口。",
-      "publishedAt": "2026-12-22T04:36:00Z"
+      "releaseNotes": "v1.2.0：全面补齐日程类型、操作按钮与清单图标。",
+      "publishedAt": "2026-12-23T06:20:00Z"
     },
     {
       "id": "com.lanmountain.hot",
-      "packageFile": "market/packages/com.lanmountain.hot-2.0.0.lmdpkg",
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.hot-2.0.0.lmdpkg",
+      "packageFile": "market/packages/com.lanmountain.hot-2.1.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.hot-2.1.0.lmdpkg",
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/hot",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/hot/README.md",
       "tags": ["official", "news", "hotlist", "zhihu", "weibo", "bilibili", "douyin", "baidu", "js", "window"],
-      "releaseNotes": "v2.0.0：升级为「全网热榜」聚合插件，修复知乎热榜接口解析，新增微博/B站/抖音/百度/头条/贴吧/澎湃/腾讯/掘金/少数派/V2EX 共 13 大实时榜单、全网热榜中心窗口、热点速览组件与分源离线缓存。",
-      "publishedAt": "2026-12-23T04:40:00Z"
+      "releaseNotes": "v2.1.0：为全部 13 个热榜源、3 个组件与所有操作按钮配置专属语义图标，并优化榜单间距。",
+      "publishedAt": "2026-12-23T06:20:00Z"
     },
     {
       "id": "com.lanmountain.word",
-      "packageFile": "market/packages/com.lanmountain.word-1.0.0.lmdpkg",
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.word-1.0.0.lmdpkg",
+      "packageFile": "market/packages/com.lanmountain.word-1.1.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.word-1.1.0.lmdpkg",
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/word",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/word/README.md",
       "tags": ["official", "dictionary", "english", "vocabulary", "js", "window"],
-      "releaseNotes": "每日英文词汇卡片与在线查词工具，支持独立查词窗口、历史记录缓存与双组件联动。",
-      "publishedAt": "2026-12-22T04:36:00Z"
+      "releaseNotes": "v1.1.0：补齐词典卡片与查词窗口全部按钮及标题图标。",
+      "publishedAt": "2026-12-23T06:20:00Z"
     },
     {
       "id": "com.lanmountain.aod",
-      "packageFile": "market/packages/com.lanmountain.aod-1.0.0.lmdpkg",
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.aod-1.0.0.lmdpkg",
+      "packageFile": "market/packages/com.lanmountain.aod-1.1.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.aod-1.1.0.lmdpkg",
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/aod",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/aod/README.md",
       "tags": ["official", "clock", "ambient", "focus", "js", "window"],
-      "releaseNotes": "极简风格大字时钟与今日进度卡片，可一键打开独立大屏时钟窗口并自定义座右铭。",
-      "publishedAt": "2026-12-22T04:36:00Z"
+      "releaseNotes": "v1.1.0：补齐时钟、大屏窗口与座右铭保存图标。",
+      "publishedAt": "2026-12-23T06:20:00Z"
     },
     {
       "id": "com.voicehub.landesktop",
-      "packageFile": "market/packages/com.voicehub.landesktop-1.0.0.lmdpkg",
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.voicehub.landesktop-1.0.0.lmdpkg",
+      "packageFile": "market/packages/com.voicehub.landesktop-1.1.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.voicehub.landesktop-1.1.0.lmdpkg",
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/voicehub",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/voicehub/README.md",
       "tags": ["official", "music", "radio", "campus", "js", "window"],
-      "releaseNotes": "展示声动校园广播电台公开排期歌单，支持播放顺序展示、本地离线缓存、自定义 API 与详情窗口。",
-      "publishedAt": "2026-12-22T08:55:00Z"
+      "releaseNotes": "v1.1.0：改用广播图标并补齐歌单操作与详情信息图标。",
+      "publishedAt": "2026-12-23T06:20:00Z"
     },
     {
       "id": "com.lanmountain.classworks",
-      "packageFile": "market/packages/com.lanmountain.classworks-1.1.0.lmdpkg",
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.classworks-1.1.0.lmdpkg",
+      "packageFile": "market/packages/com.lanmountain.classworks-1.2.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.classworks-1.2.0.lmdpkg",
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/classworks",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/classworks/README.md",
       "tags": ["official", "education", "homework", "sync", "webview", "js", "window"],
-      "releaseNotes": "v1.1.0：一站式升级，新增内置 WebView 一键登录（zerocat.dev/oauth）、直接粘贴 Token、本地勾选完成、新增/编辑/删除作业及云端双向同步（保留 attendance 字段）。",
-      "publishedAt": "2026-12-22T12:50:00Z"
+      "releaseNotes": "v1.2.0：补齐学业图标与登录/同步/编辑/删除等全部操作按钮图标。",
+      "publishedAt": "2026-12-23T06:20:00Z"
     },
     {
       "id": "com.lanmountain.filehelper",
-      "packageFile": "market/packages/com.lanmountain.filehelper-1.0.0.lmdpkg",
-      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.filehelper-1.0.0.lmdpkg",
+      "packageFile": "market/packages/com.lanmountain.filehelper-1.1.0.lmdpkg",
+      "downloadUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanAirApp/mygo/market/packages/com.lanmountain.filehelper-1.1.0.lmdpkg",
       "repositoryUrl": "https://github.com/wwiinnddyy/LanMountainDesktop/tree/mygo/examples/plugins/filehelper",
       "readmeUrl": "https://raw.githubusercontent.com/wwiinnddyy/LanMountainDesktop/mygo/examples/plugins/filehelper/README.md",
       "tags": ["official", "wechat", "filehelper", "webview", "js", "window"],
-      "releaseNotes": "原样内嵌微信网页版文件传输助手（WebView2 / WKWebView / WebKitGTK），支持扫码登录、持久会话、真实文件下载与一键放大窗口。",
-      "publishedAt": "2026-12-22T09:26:00Z"
+      "releaseNotes": "v1.1.0：为工具栏刷新、下载目录、放大与关闭按钮补齐图标。",
+      "publishedAt": "2026-12-23T06:20:00Z"
     }
   ]
 }
